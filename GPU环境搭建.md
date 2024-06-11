@@ -98,6 +98,18 @@ conda activate mc
 
 ![image-20240608001753205](https://hermes981128.oss-cn-shanghai.aliyuncs.com/ImageBed/image-20240608001753205.png)
 
+>如果不想使用conda安装CUDA ，可以自行手动下载安装（新手请老老实实按照教程走）
+>
+>[CUDA 历史版本下载](https://developer.nvidia.com/cuda-toolkit-archive)
+>
+>[cuDNN 历史版本下载](https://developer.nvidia.com/rdp/cudnn-archive)
+>
+>
+>
+>官网最新的 CUDA 已经到了 12.5.0 (May 2024)，不建议直接用最新版。下面相关的 python 库对于 CUDA 的支持是有版本要求的，如 [paddlepaddle-gpu 对应 CUDA 版本](https://www.paddlepaddle.org.cn/documentation/docs/zh/install/pip/windows-pip.html#shouxianqingninxuanzenindebanben)，下方安装命令中对应的是 CUDA 11.7，cuDNN v8.4.1。
+>
+>
+
 进入`paddle`官网：[飞桨PaddlePaddle-源于产业实践的开源深度学习平台](https://www.paddlepaddle.org.cn/)
 
 复制如下命令：
@@ -138,4 +150,3 @@ python .\background\main.py
 ```shell
 conda activate mc
 ```
-
